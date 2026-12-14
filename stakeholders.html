@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stakeholders &mdash; Renters&rsquo; Rights Act Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Set theme before paint to avoid a flash of the wrong colour scheme. */
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="site-nav-inner">
+      <a class="site-nav-brand" href="index.html">RRA Tracker</a>
+      <div class="site-nav-links">
+        <a href="index.html">Home</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="map.html">Map</a>
+        <a href="stakeholders.html" aria-current="page">Stakeholders</a>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true">&#9788;</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page">
+    <main>
+      <section class="stakeholders" id="stakeholders" aria-labelledby="stakeholders-heading">
+        <h1 id="stakeholders-heading" class="section-heading">Stakeholder Views</h1>
+
+        <div class="stakeholder-list">
+          <div class="stakeholder-card">
+            <h3 class="stakeholder-name">Generation Rent <span class="stakeholder-role">(tenant campaign group)</span></h3>
+            <p class="stakeholder-text">
+              Has welcomed the Act as historic and celebrated the end of Section 21, but argues
+              the reforms will only work if enforcement is properly resourced. Its chief
+              executive gave evidence to the London Assembly Housing Committee in January 2026
+              warning that councils need stronger capacity to hold landlords accountable. The
+              group is also campaigning hard on what it calls the biggest gap in the law, the
+              absence of rent controls.
+            </p>
+            <a class="stakeholder-link" href="https://www.generationrent.org" target="_blank" rel="noopener noreferrer">generationrent.org</a>
+          </div>
+
+          <div class="stakeholder-card">
+            <h3 class="stakeholder-name">Shelter <span class="stakeholder-role">(housing and homelessness charity)</span></h3>
+            <p class="stakeholder-text">
+              Has campaigned for these reforms for years and frames the Act as a major win for
+              renters, with particular emphasis on the end of Section 21 and stronger
+              protections for groups who have faced discrimination in the rental market.
+              Watches the rollout of the database and ombudsman as the test of whether the
+              rights become real in practice.
+            </p>
+            <a class="stakeholder-link" href="https://england.shelter.org.uk" target="_blank" rel="noopener noreferrer">england.shelter.org.uk</a>
+          </div>
+
+          <div class="stakeholder-card">
+            <h3 class="stakeholder-name">National Residential Landlords Association <span class="stakeholder-role">(landlord body)</span></h3>
+            <p class="stakeholder-text">
+              Represents landlords and has focused on the practical burden of compliance: the
+              transition of existing tenancies, the new possession grounds, and the coming
+              requirement to register on the database. Its public material is largely
+              operational guidance for members preparing for each phase, which itself signals
+              how significant the changes are for the sector.
+            </p>
+            <a class="stakeholder-link" href="https://www.nrla.org.uk" target="_blank" rel="noopener noreferrer">nrla.org.uk</a>
+          </div>
+
+          <div class="stakeholder-card">
+            <h3 class="stakeholder-name">House of Commons Library <span class="stakeholder-role">(neutral parliamentary research service)</span></h3>
+            <p class="stakeholder-text">
+              Provides the impartial reference point. Its briefing sets out the three-phase
+              implementation plan, the scale of the private rented sector, and the secondary
+              legislation still required, without taking a side. Useful as the plain-facts
+              anchor against the advocacy voices above.
+            </p>
+            <a class="stakeholder-link" href="https://commonslibrary.parliament.uk" target="_blank" rel="noopener noreferrer">commonslibrary.parliament.uk</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>Last updated: 11 November 2026</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

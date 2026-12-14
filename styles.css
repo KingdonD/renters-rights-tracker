@@ -548,3 +548,29 @@ main {
   color: var(--color-text-muted);
   font-size: 0.85rem;
 }
+
+/* Multi-page navigation */
+.site-nav-links a[aria-current="page"] {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+/* On phones, put the page links on their own row */
+@media (max-width: 560px) {
+  :root {
+    --nav-height: 92px;
+  }
+
+  .site-nav-inner {
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 8px;
+  }
+
+  .site-nav-links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+}

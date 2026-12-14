@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map &mdash; Renters&rsquo; Rights Act Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Set theme before paint to avoid a flash of the wrong colour scheme. */
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="site-nav-inner">
+      <a class="site-nav-brand" href="index.html">RRA Tracker</a>
+      <div class="site-nav-links">
+        <a href="index.html">Home</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="map.html" aria-current="page">Map</a>
+        <a href="stakeholders.html">Stakeholders</a>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true">&#9788;</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="page">
+    <main>
+      <section class="map-embed" aria-labelledby="map-heading">
+        <h1 id="map-heading" class="section-heading">Where London&rsquo;s private renters live</h1>
+        <iframe title="In 11 of London's 33 boroughs, more than a third of households rent privately" aria-label="Choropleth map" id="datawrapper-chart-9zZH5" src="https://datawrapper.dwcdn.net/9zZH5/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="599" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>Last updated: 11 November 2026</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
