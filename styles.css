@@ -409,6 +409,23 @@ main {
   font-size: 0.85rem;
 }
 
+.map-embed {
+  max-width: 700px;
+  margin-top: 28px;
+}
+
+.map-heading {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.map-embed iframe {
+  display: block;
+  background: #ffffff; /* keeps the map readable in dark mode */
+  border-radius: var(--radius);
+}
+
 .timeline-meta {
   margin: 0 0 4px;
   color: var(--color-text-muted);
